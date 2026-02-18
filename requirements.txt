@@ -1,0 +1,6 @@
+torch
+sounddevice
+numpy
+openai-whisper
+transformers
+accelerate
